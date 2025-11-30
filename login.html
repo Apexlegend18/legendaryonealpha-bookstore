@@ -1,0 +1,33 @@
+<h3 class="fw-semibold mb-3">Create Account</h3>
+<form method="POST" class="p-3 bg-white shadow-sm rounded mb-4" style="max-width: 350px;">
+    <input class="form-control mb-2" name="new_username" placeholder="Username">
+    <input class="form-control mb-2" name="new_email" placeholder="Email">
+    <input class="form-control mb-3" name="new_password" placeholder="Password" type="password">
+    <button class="btn btn-success w-100">Create Account</button>
+</form>
+
+<h3 class="fw-semibold mb-3">Login</h3>
+
+<form method="POST" class="p-3 bg-white shadow-sm rounded" style="max-width: 350px;">
+    <input class="form-control mb-2" name="username" placeholder="Username">
+    <input class="form-control mb-3" name="password" placeholder="Password" type="password">
+    <button class="btn btn-dark w-100">Login</button>
+</form>
+
+<!-- Newsletter and New Books Signup -->
+<div class="mt-4 p-3 bg-light rounded" style="max-width: 350px;">
+    <h5 class="fw-semibold mb-2">Sign up for updates</h5>
+    <form method="POST">
+        <input class="form-control mb-2" name="email" placeholder="Your Email">
+        <div class="form-check mb-2">
+            <input class="form-check-input" type="checkbox" name="newsletter" id="newsletter">
+            <label class="form-check-label" for="newsletter">Newsletter</label>
+        </div>
+        <div class="form-check mb-3">
+            <input class="form-check-input" type="checkbox" name="newbooks" id="newbooks">
+            <label class="form-check-label" for="newbooks">New Books Alerts</label>
+        </div>
+        <button class="btn btn-primary w-100">Sign Up</button>
+    </form>
+</div>
+
